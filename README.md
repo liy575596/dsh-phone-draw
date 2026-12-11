@@ -29,7 +29,7 @@ dsh-go → draw_image 工具 → sd-cli（手机 CPU）→ SD-Turbo → PNG
 在 dsh-go 的插件市场里添加索引：
 
 ```
-https://<你的用户名>.github.io/dsh-phone-draw/market/index.json
+https://liy575596.github.io/dsh-phone-draw/market/index.json
 ```
 
 然后搜索「手机本地生图」安装。
@@ -38,7 +38,7 @@ https://<你的用户名>.github.io/dsh-phone-draw/market/index.json
 
 ```bash
 # 从 GitHub 安装（需要 pnpm 在 PATH 里）
-dsh plugin install git+https://github.com/<你的用户名>/dsh-phone-draw.git
+dsh plugin install git+https://github.com/liy575596/dsh-phone-draw.git
 ```
 
 或者把本仓库目录放进 profile 的 `node_modules/`，并在 `package.json` 的 `dsh.profile.bundles` 里加上 `dsh-phone-draw`。
