@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "手机本地生图",
+    "description": "在手机 CPU 上运行 stable-diffusion.cpp，dsh-go 的智能体可以直接调用 draw_image 出图，不需要联网，也不经过外部生图 app。",
+    "detail": "docs/DETAIL.md"
+  }
+}

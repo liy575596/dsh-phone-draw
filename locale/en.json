@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "On-device image generation",
+    "description": "Runs stable-diffusion.cpp on the phone CPU so the dsh-go agent can call draw_image directly, with no network and no external image app.",
+    "detail": "docs/DETAIL.md"
+  }
+}

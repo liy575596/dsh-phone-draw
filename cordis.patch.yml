@@ -1,0 +1,6 @@
+# dsh-phone-draw bundle patch
+#
+# 只插入一行：phone-draw。工具名 draw_image，实现在 lib/index.js。
+- insert:
+    - id: phone-draw
+      name: dsh-phone-draw
