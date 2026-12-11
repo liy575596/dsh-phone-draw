@@ -41,5 +41,14 @@
   "engines": {
     "node": ">=18"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liy575596/dsh-phone-draw.git"
+  },
+  "homepage": "https://github.com/liy575596/dsh-phone-draw#readme",
+  "bugs": {
+    "url": "https://github.com/liy575596/dsh-phone-draw/issues"
+  },
+  "author": "liy575596"
 }
