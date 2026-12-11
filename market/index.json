@@ -48,10 +48,10 @@
         "en": "Generate images with a local diffusion model on the phone CPU, offline and without any external app. Ships a settings panel and model manager."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB4PSIxNCIgeT0iNCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjU2IiByeD0iNiIgZmlsbD0iIzFmMjkzNyIvPgogIDxyZWN0IHg9IjE3IiB5PSI5IiB3aWR0aD0iMzAiIGhlaWdodD0iNDQiIHJ4PSIzIiBmaWxsPSIjNDMzOGNhIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSI1NiIgcj0iMiIgZmlsbD0iIzljYTNhZiIvPgogIDxwYXRoIGQ9Ik0yNCA0MCBMMzEgMjQgTDM4IDMyIEw0NCAyMCIgc3Ryb2tlPSIjZmJiZjI0IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ0IiBjeT0iMjAiIHI9IjMuNSIgZmlsbD0iI2Y0NzJiNiIvPgo8L3N2Zz4K",
-      "author": "YOUR_GITHUB_USER",
-      "homepage": "https://github.com/YOUR_GITHUB_USER/dsh-phone-draw#readme",
+      "author": "liy575596",
+      "homepage": "https://github.com/liy575596/dsh-phone-draw#readme",
       "repository": {
-        "url": "https://github.com/YOUR_GITHUB_USER/dsh-phone-draw"
+        "url": "https://github.com/liy575596/dsh-phone-draw"
       },
       "metadata": {
         "category": "vision",
@@ -71,11 +71,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1796977148,
+          "publishTimestamp": 1796978320,
           "source": {
             "type": "git",
-            "url": "https://github.com/YOUR_GITHUB_USER/dsh-phone-draw",
-            "commit": "54614434b9b7503dc857f35104fa16fcd9a4e277"
+            "url": "https://github.com/liy575596/dsh-phone-draw",
+            "commit": "284a46d4a86c46153cc73361a922bf210621a76c"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1 <0.3.0"
