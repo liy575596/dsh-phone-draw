@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "手机本地生图",
+    "en": "On-device image generation"
+  },
+  "description": {
+    "zh": "在手机 CPU 上跑 stable-diffusion.cpp，dsh-go 的智能体直接调用 draw_image 出图。引擎随包附送，不需要 root。",
+    "en": "Run stable-diffusion.cpp on the phone CPU so the dsh-go agent can call draw_image directly. Engine bundled, no root required."
+  },
+  "metadata": {
+    "categories": {
+      "vision": {
+        "title": {
+          "zh": "图像与视频",
+          "en": "Image and video"
+        }
+      }
+    },
+    "labels": {
+      "ondevice": {
+        "title": {
+          "zh": "端侧推理",
+          "en": "On-device inference"
+        }
+      },
+      "diffusion": {
+        "title": {
+          "zh": "扩散模型",
+          "en": "Diffusion models"
+        }
+      },
+      "sd": {
+        "title": "Stable Diffusion"
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-phone-draw",
+      "title": {
+        "zh": "手机本地生图",
+        "en": "On-device image generation"
+      },
+      "description": {
+        "zh": "在手机 CPU 上跑扩散模型出图，不需要联网、不经过外部 app。带尺寸/模型/提示词调整面板和模型管理。",
+        "en": "Generate images with a local diffusion model on the phone CPU, offline and without any external app. Ships a settings panel and model manager."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB4PSIxNCIgeT0iNCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjU2IiByeD0iNiIgZmlsbD0iIzFmMjkzNyIvPgogIDxyZWN0IHg9IjE3IiB5PSI5IiB3aWR0aD0iMzAiIGhlaWdodD0iNDQiIHJ4PSIzIiBmaWxsPSIjNDMzOGNhIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSI1NiIgcj0iMiIgZmlsbD0iIzljYTNhZiIvPgogIDxwYXRoIGQ9Ik0yNCA0MCBMMzEgMjQgTDM4IDMyIEw0NCAyMCIgc3Ryb2tlPSIjZmJiZjI0IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ0IiBjeT0iMjAiIHI9IjMuNSIgZmlsbD0iI2Y0NzJiNiIvPgo8L3N2Zz4K",
+      "author": "YOUR_GITHUB_USER",
+      "homepage": "https://github.com/YOUR_GITHUB_USER/dsh-phone-draw#readme",
+      "repository": {
+        "url": "https://github.com/YOUR_GITHUB_USER/dsh-phone-draw"
+      },
+      "metadata": {
+        "category": "vision",
+        "keywords": [
+          "stable-diffusion",
+          "diffusion",
+          "on-device",
+          "image-generation"
+        ],
+        "labels": [
+          "ondevice",
+          "diffusion",
+          "sd"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796977148,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/YOUR_GITHUB_USER/dsh-phone-draw",
+            "commit": "54614434b9b7503dc857f35104fa16fcd9a4e277"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
