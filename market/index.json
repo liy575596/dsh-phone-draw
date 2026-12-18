@@ -70,12 +70,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1796978320,
+          "version": "0.4.0",
+          "publishTimestamp": 1797566635,
           "source": {
             "type": "git",
             "url": "https://github.com/liy575596/dsh-phone-draw",
-            "commit": "284a46d4a86c46153cc73361a922bf210621a76c"
+            "commit": "827a3c19d1ae7162da6053d48b9a220bf8f6d310"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1 <0.3.0"
